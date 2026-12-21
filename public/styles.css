@@ -1,0 +1,149 @@
+/* NoteSaw Custom Styles (on top of Bootstrap 5.3) */
+:root {
+  --ns-sidebar-width: 260px;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: 'Sarabun', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: #f4f6f9;
+  min-height: 100vh;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Comfortable touch targets for iPhone / Android / iPad */
+.btn,
+.form-control,
+.form-select,
+.nav-link {
+  min-height: 40px;
+}
+
+.btn-sm {
+  min-height: 34px;
+}
+
+/* Note cards */
+.note-card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-top-width: 4px;
+  border-radius: 0.75rem;
+}
+
+.note-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(13, 110, 253, 0.08);
+}
+
+.note-excerpt {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  white-space: pre-line;
+  word-break: break-word;
+}
+
+.note-content-full {
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.75;
+  font-size: 1.02rem;
+}
+
+/* Desktop & Tablet Sidebar */
+@media (min-width: 992px) {
+  .ns-sidebar {
+    width: var(--ns-sidebar-width);
+    flex-shrink: 0;
+  }
+}
+
+.ns-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.55rem 0.85rem;
+  border-radius: 0.55rem;
+  color: #343a40;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.ns-nav-link:hover {
+  background-color: rgba(13, 110, 253, 0.08);
+  color: #0d6efd;
+}
+
+.ns-nav-link.active {
+  background-color: #0d6efd;
+  color: #ffffff;
+}
+
+.ns-color-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* Admin theme accents */
+.admin-body {
+  background-color: #eef1f5;
+}
+
+.admin-sidebar {
+  background: #1b2230;
+  color: #e9ecef;
+}
+
+.admin-sidebar .ns-nav-link {
+  color: #cbd5e1;
+}
+
+.admin-sidebar .ns-nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.admin-sidebar .ns-nav-link.active {
+  background-color: #0d6efd;
+  color: #ffffff;
+}
+
+/* Image preview thumbnail */
+.attachment-thumb {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+/* Circular profile avatars */
+.ns-avatar {
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.ns-avatar-fallback {
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+  background-color: #e7f1ff;
+  color: #0d6efd;
+}
+
+/* Safe area navbar padding on iOS notch devices */
+.navbar {
+  padding-top: max(0.5rem, env(safe-area-inset-top));
+}

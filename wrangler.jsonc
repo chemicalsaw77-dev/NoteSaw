@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "notesaw",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-04-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    "APP_NAME": "NoteSaw",
+    "APP_TIMEZONE": "Asia/Bangkok",
+    "APP_URL": "http://localhost:8787",
+    "EMAIL_PROVIDER": "console",
+    "EMAIL_FROM": "NoteSaw <noreply@yourdomain.com>"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "notesaw-db",
+      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "triggers": {
+    "crons": ["*/15 * * * *"]
+  }
+}

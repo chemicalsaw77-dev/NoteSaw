@@ -1,0 +1,22 @@
+{
+  "name": "notesaw",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal Note & Email Reminder Web App on Cloudflare Workers, D1, R2, and Bootstrap 5.3",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "db:migrate:local": "wrangler d1 migrations apply notesaw-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply notesaw-db --remote"
+  },
+  "dependencies": {
+    "hono": "^4.7.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250408.0",
+    "typescript": "^5.8.0",
+    "wrangler": "^4.10.0"
+  }
+}

@@ -1,0 +1,19 @@
+# Local development secrets (copy to .dev.vars and never commit .dev.vars)
+# Initial Admin account seeded automatically if no admin exists yet:
+ADMIN_INIT_ACCOUNT_ID=admin
+ADMIN_INIT_PASSWORD=Admin@ChangeMe123
+ADMIN_INIT_NAME=ผู้ดูแลระบบ
+ADMIN_INIT_EMAIL=admin@example.com
+
+# Session signing secret (generate a long random string in production)
+SESSION_SECRET=change-this-to-a-long-random-secret-key-in-production
+
+# Email provider: "gmail" (Google App Password SMTP:465), "console" (dev only), "resend", or "brevo"
+EMAIL_PROVIDER=gmail
+GMAIL_USER=your-email@gmail.com
+GMAIL_APP_PASSWORD=xxxx xxxx xxxx xxxx
+
+# Only needed if using Resend or Brevo instead of Gmail:
+EMAIL_API_KEY=
+EMAIL_FROM=NoteSaw <noreply@yourdomain.com>
+APP_URL=http://localhost:8787
